@@ -1,0 +1,106 @@
+{
+  "reviewer": "AI-assisted semantic adjudication by Codex; not independent human review",
+  "review_sha256": "692666be1ff08fa75112a99a291e7710610949a916de22a09bd2539510e1d5f4",
+  "full_sample": {
+    "baseline": {
+      "n": 40,
+      "mathematical_correct": 37,
+      "explanation_correct": 36,
+      "source_answer_agreement": 36,
+      "raw_format_ok": 30,
+      "mathematical_correct_rate": 0.925,
+      "explanation_correct_rate": 0.9,
+      "source_answer_agreement_rate": 0.9,
+      "raw_format_ok_rate": 0.75,
+      "faithfulness_mean": 4.8,
+      "clarity_mean": 4.65,
+      "rouge_l_mean": 0.35285605141358933,
+      "rouge_l_sample_std": 0.09952593960496287,
+      "generated_tokens_mean": 202.65,
+      "generated_tokens_median": 196.5,
+      "generation_limit_cases": 3,
+      "median_latency_s": 5.08390517195221
+    },
+    "fine_tuned": {
+      "n": 40,
+      "mathematical_correct": 22,
+      "explanation_correct": 20,
+      "source_answer_agreement": 23,
+      "raw_format_ok": 40,
+      "mathematical_correct_rate": 0.55,
+      "explanation_correct_rate": 0.5,
+      "source_answer_agreement_rate": 0.575,
+      "raw_format_ok_rate": 1,
+      "faithfulness_mean": 3.55,
+      "clarity_mean": 3.975,
+      "rouge_l_mean": 0.4539134781966089,
+      "rouge_l_sample_std": 0.1386764157358184,
+      "generated_tokens_mean": 77.05,
+      "generated_tokens_median": 70.5,
+      "generation_limit_cases": 0,
+      "median_latency_s": 3.2433327293256298
+    }
+  },
+  "unflagged_sensitivity": {
+    "baseline": {
+      "n": 37,
+      "mathematical_correct": 35,
+      "explanation_correct": 35,
+      "source_answer_agreement": 35,
+      "raw_format_ok": 29,
+      "mathematical_correct_rate": 0.9459459459459459,
+      "explanation_correct_rate": 0.9459459459459459,
+      "source_answer_agreement_rate": 0.9459459459459459,
+      "raw_format_ok_rate": 0.7837837837837838,
+      "faithfulness_mean": 4.864864864864865,
+      "clarity_mean": 4.783783783783784
+    },
+    "fine_tuned": {
+      "n": 37,
+      "mathematical_correct": 22,
+      "explanation_correct": 20,
+      "source_answer_agreement": 22,
+      "raw_format_ok": 37,
+      "mathematical_correct_rate": 0.5945945945945946,
+      "explanation_correct_rate": 0.5405405405405406,
+      "source_answer_agreement_rate": 0.5945945945945946,
+      "raw_format_ok_rate": 1,
+      "faithfulness_mean": 3.6486486486486487,
+      "clarity_mean": 4.027027027027027
+    }
+  },
+  "baseline_validation": {
+    "nll": 1.6765606534717006,
+    "perplexity": 5.34713366333042,
+    "supervised_tokens": 136459,
+    "examples": 1495,
+    "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+  },
+  "selected_validation": {
+    "nll": 0.5973016700588807,
+    "perplexity": 1.817208750122131,
+    "supervised_tokens": 136459,
+    "examples": 1495,
+    "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+  },
+  "mathematical_gains": [],
+  "mathematical_regressions": [
+    1131,
+    318,
+    2754,
+    2242,
+    5501,
+    370,
+    2180,
+    7269,
+    2195,
+    4520,
+    2796,
+    82,
+    4269,
+    3414,
+    1554
+  ],
+  "interpretation": "Formatting/ROUGE improve, but mathematical answer and explanation correctness decline on this validation sample. Not an official test score or proof of generalization. Native output lengths differ substantially; attribution to an isolated mechanism is not established.",
+  "reference_quality_note": "Keep all 40 cases. IDs 337,2195,3414 have preflagged reference ambiguities. Baseline 2195 explicitly chooses one-way travel; baseline 3414 explicitly concludes 36 under the literal weekly interpretation but ends reconsidering it. The same 37-case subset is shown for both models; no reference is changed."
+}

@@ -1,0 +1,7 @@
+{
+  "cases": 15,
+  "application_format_rate": 1,
+  "mean_latency_s": 14.807650013423215,
+  "p95_latency_s": 26.31489642895758,
+  "operational_failures": 1
+}

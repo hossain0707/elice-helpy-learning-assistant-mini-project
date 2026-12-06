@@ -1,0 +1,53 @@
+{
+  "selected_checkpoint_hashes": {
+    "adapter_config.json": "1454ac1ec7dc63fddf38c69924e0fea299f0d8abd3484f02230f21aee2906fcc",
+    "adapter_model.safetensors": "dbcbc71013214d1785ce7a3bfb4fbd8dffd1c2fa314e4d873980ddf952900a1e"
+  },
+  "completed_epochs": 2,
+  "optimizer_updates": 748,
+  "unique_examples": 5976,
+  "exposures_per_example": 2,
+  "checkpoint_relative": "models/fine_tuned/lfm3_part1_20261206_113342/epoch_2",
+  "criterion": "minimum full validation assistant-token loss among trained epoch checkpoints",
+  "selected_validation": {
+    "nll": 0.5973016700588807,
+    "perplexity": 1.817208750122131,
+    "supervised_tokens": 136459,
+    "examples": 1495,
+    "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+  },
+  "baseline_validation": {
+    "nll": 1.6765606534717006,
+    "perplexity": 5.34713366333042,
+    "supervised_tokens": 136459,
+    "examples": 1495,
+    "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "update": 374,
+      "training_loss": 0.7461176940851494,
+      "nll": 0.6051484974186866,
+      "perplexity": 1.8315241653036702,
+      "supervised_tokens": 136459,
+      "examples": 1495,
+      "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+    },
+    {
+      "epoch": 2,
+      "update": 748,
+      "training_loss": 0.5927229948492074,
+      "nll": 0.5973016700588807,
+      "perplexity": 1.817208750122131,
+      "supervised_tokens": 136459,
+      "examples": 1495,
+      "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+    }
+  ],
+  "training_compute_seconds": 1702.6952517337631,
+  "training_stage_wall_seconds": 1927.4670673150104,
+  "peak_allocated_gib": 6.2163286209106445,
+  "peak_reserved_gib": 7.80078125,
+  "status": "training verified; generated evaluation/manual review pending"
+}

@@ -1,0 +1,44 @@
+LFM3_CLEANING_REPORT {
+  "source": 7473,
+  "retained_before_tokenizer": 7471,
+  "seed": 42,
+  "provisional_split": {
+    "train": 5976,
+    "validation": 1495
+  },
+  "counts": {
+    "calculator_annotations_verified": 23706,
+    "annotation_records_cleaned": 7376,
+    "reviewed_quality_exclusions": 2
+  },
+  "arithmetic_mismatches": [],
+  "unsupported_annotations": [
+    {
+      "source_id": 394,
+      "annotation": "560//10=56"
+    },
+    {
+      "source_id": 4169,
+      "annotation": "180//3=60"
+    }
+  ],
+  "limitations": [
+    "Verified annotations do not prove full explanations or question assumptions",
+    "Exact/number-masked and four reviewed-pair groups do not eliminate all semantic overlap",
+    "Known quality exclusions are prior-reference decisions, not newly discovered by this run",
+    "Final split is recomputed after whole-record token-length filtering"
+  ]
+}
+Provisional pre-tokenizer split: 5976 1495
+EXPLANATION_REVIEW_SAMPLE {"source_id": 5240, "instruction": "Theresa has 5 more than thrice as many video games as Julia. Julia has a third as many video games as Tory. If Tory has 6 video games, how many video games does Theresa have?", "reasoning": "Julia has 1/3*6=2 video games.\nTheresa has 3*2+5=11 video games.", "response": "11"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 912, "instruction": "Betty picked 16 strawberries. Matthew picked 20 more strawberries than Betty and twice as many as Natalie. They used their strawberries to make jam. One jar of jam used 7 strawberries and they sold each jar at $4. How much money were they able to make from the strawberries they picked?", "reasoning": "Matthew picked 16 + 20 = 36 strawberries.\nNatalie picked 36/2 = 18 strawberries.\nAll together, they have 16 + 36 + 18 = 70 strawberries.\nThey can make 70/7 = 10 jars of strawberries.\nThey earn 10 x $4 = $40 from the strawberries they picked.", "response": "40"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 204, "instruction": "Jack has a stack of books that is 12 inches thick. He knows from experience that 80 pages is one inch thick. If he has 6 books, how many pages is each one on average?", "reasoning": "There are 960 pages because 80 x 12 = 960\nEach book is 160 pages because 960 / 6 = 160", "response": "160"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 6076, "instruction": "A farmer has 51 cows. The farmer adds five new cows to its herd and then sells a quarter of the herd. How many cows does the farmer have left?", "reasoning": "The farmer has 51+5 = 56 cows in its herd.\nThe farmer sells 56/4 = 14 cows of the herd.\nThe farmer now has 56-14 = 42 cows.", "response": "42"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 2254, "instruction": "Aubrey has a deck of cards with 52 cards in it. She then adds two additional cards to the deck. If she splits the deck evenly among herself and two other players, how many cards does each player have?", "reasoning": "The deck has 54 cards because 52 + 2 = 54\nThere are three players because 1 + 2 = 3\nEach player gets 18 cards because 54 / 3 = 18", "response": "18"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 2007, "instruction": "Merry is taking care of 10 lambs. Her brother takes care of 3 more lambs than Merry. How many lambs do Merry and her brother have?", "reasoning": "Merry's brother takes care of 10 + 3 = 13 lambs.\nSo, together Merry and her brother have 10 + 13 = 23 lambs.", "response": "23"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 1829, "instruction": "Harry needs to buy 5 spellbooks that each cost 5 gold, three potion kits that each cost 20 silver, and one owl that costs 28 gold. There are 9 silver to a gold. How much will Harry pay total, in silvers?", "reasoning": "First find the total cost of the spellbooks by multiplying the price per book by the number of books: 5 books * 5 gold/book = 25 gold\nThen add that amount to the cost of the owl: 25 gold + 28 gold = 53 gold\nNow multiply that number by the conversion rate between gold and silver: 53 gold * 9 silver/gold = 477 silver\nNow find the total cost of the potion kits by multiplying the price per kit by the number of kit: 3 kits * 20 silver/kit = 60 silver\nNow add that amount to the cost of the books and owl to find Harry's total spending: 60 silver + 477 silver = 537 silver", "response": "537"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 1144, "instruction": "Michael has two brothers. His oldest brother is 1 year older than twice Michael's age when Michael was a year younger. His younger brother is 5 years old, which is a third of the age of the older brother. What is their combined age?", "reasoning": "The oldest brother is 15 because 3 x 5 = 15\nMichael is 8 because if 1 + (Michael's age - 1) x 2 = 15 then Michael's age = 8\nTheir combined age is 28 because 5 + 15 + 8 = 28", "response": "28"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 6035, "instruction": "Cherry put up a delivery service. She charges $2.50 for a 3-5 kilograms cargo and $4 for a 6-8 kilograms cargo. If she delivers four 5 kilograms cargo and two 8 kilograms cargo per day, how much money will she earn in a week?", "reasoning": "Cherry earns $2.50 x 4= $10 after delivering four 5 kilograms of cargo per day.\nShe earns $4 x 2= $8 after delivering two 8 kilograms of cargo per day.\nSo, her total earning per day is $8+$10= $18.\nTherefore, she will earn $18 x 7= $126 in a week.", "response": "126"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 839, "instruction": "The Rotary Club is holding its annual fundraising Omelet Breakfast, with tickets sold in advance. The tickets come in different price levels, for young children, older children, adults, and seniors. This year they sold 53 small children tickets, 35 older children tickets, 75 adult tickets, and 37 senior tickets. To figure out how many eggs they need to buy, the club estimates that small children can eat a half omelet, older children can eat a whole omelet, adults will eat two omelets, and seniors will eat one and a half omelets. Just to be on the safe side, they get enough eggs to make 25 extra omelets. If they use 2 eggs for each omelet, how many eggs will they need to buy?", "reasoning": "They'll need to make an estimated 0.5 * 53 = 26.5 omelets for small children.\nThey'll need to make an estimated 1 * 35 = 35 omelets for older children.\nThey'll need to make an estimated 2 * 75 = 150 omelets for the adults.\nAnd they'll need to make an estimated 1.5 * 37 = 55.5 omelets for the seniors.\nAlong with the 25 extra omelets they'll make as a buffer, they will need enough eggs for 26.5 + 35 + 150 + 55.5 + 25 = 292 omelets.\nSo they will need 2 * 292 = 584 eggs.", "response": "584"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 5545, "instruction": "Wes wants to place a large planter pot at each corner of his rectangle-shaped pool.  Each planter will have a large palm fern that is $15.00 per plant, 4 creeping jennies that costs $4.00 per plant and 4 geraniums that cost $3.50 per plant.  How much will it cost to fill all the pots?", "reasoning": "Each pot will have 4 creeping jennies that cost $4.00 each so that's 4*4 = $16.00\nEach pot will have 4 geraniums that are $3.50 each so that's 4*3.50 = $14.00 each\nThe fern is $15.00, the creeping jennies are $16.00 and the geraniums are $14.00 for a total of 15+16+14 = $45.00 per pot\nHe wants a planter at each corner of his rectangle pool. A rectangle has 4 corners so he needs 4 pots at $45.00 per pot for a total of 4*45 = $180.00", "response": "180"}
+EXPLANATION_REVIEW_SAMPLE {"source_id": 6069, "instruction": "Mia can decorate 2 dozen Easter eggs per hour. Her little brother Billy can only decorate 10 eggs per hour. They need to decorate 170 eggs for the Easter egg hunt. If they work together, how long will it take them to decorate all the eggs?", "reasoning": "Working together, they can decorate 24 + 10 = 34 eggs per hour.\nIt will take them 170 / 34 = 5 hours to decorate all of the eggs.", "response": "5"}

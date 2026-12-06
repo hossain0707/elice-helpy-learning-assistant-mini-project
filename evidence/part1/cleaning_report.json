@@ -1,0 +1,31 @@
+{
+  "source": 7473,
+  "retained_before_tokenizer": 7471,
+  "seed": 42,
+  "provisional_split": {
+    "train": 5976,
+    "validation": 1495
+  },
+  "counts": {
+    "calculator_annotations_verified": 23706,
+    "annotation_records_cleaned": 7376,
+    "reviewed_quality_exclusions": 2
+  },
+  "arithmetic_mismatches": [],
+  "unsupported_annotations": [
+    {
+      "source_id": 394,
+      "annotation": "560//10=56"
+    },
+    {
+      "source_id": 4169,
+      "annotation": "180//3=60"
+    }
+  ],
+  "limitations": [
+    "Verified annotations do not prove full explanations or question assumptions",
+    "Exact/number-masked and four reviewed-pair groups do not eliminate all semantic overlap",
+    "Known quality exclusions are prior-reference decisions, not newly discovered by this run",
+    "Final split is recomputed after whole-record token-length filtering"
+  ]
+}

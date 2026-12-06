@@ -1,0 +1,17 @@
+{
+  "explanation_correct": 12,
+  "numerical_or_calculation_correct": 12,
+  "strict_full_answer_correct": 12,
+  "cases": 15,
+  "requested_tool_workflows_correct": 3,
+  "requested_tool_workflows": 5,
+  "termination_counts": {
+    "repeat_guard": 10,
+    "execution_failure": 1,
+    "abstain": 2,
+    "final": 1,
+    "clarify": 1
+  },
+  "total_model_calls": 51,
+  "note": "The original composite uses frozen essential-answer correctness, not this auxiliary strict full-answer measure. A02 meets its frozen core criteria but contains a wrong optional ratio; its numerical/explanation/faithfulness failures remain visible. No score formula or test case was changed."
+}

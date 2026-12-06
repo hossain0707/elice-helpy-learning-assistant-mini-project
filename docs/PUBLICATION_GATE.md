@@ -1,0 +1,1 @@
+Publication explicitly authorized by the owner on 7 December 2026. Only the technical companion and project artifacts are published; the issued assessment and private submission notebook are excluded. LFM license terms remain included. Owner authorization does not establish Elice assessment eligibility. No new training or inference was performed.

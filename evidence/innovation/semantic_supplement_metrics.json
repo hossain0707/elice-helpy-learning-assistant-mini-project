@@ -1,0 +1,20 @@
+{
+  "pairs": 10,
+  "reviewer": "AI-assisted semantic adjudication by Codex; not independent human review",
+  "review_sha256": "139abea2e435dc4a03cf51c3ac029da78809752bd51929a40b622b5bd0732d60",
+  "baseline_final_answer_correct": 9,
+  "innovation_final_answer_correct": 9,
+  "baseline_explanation_correct": 8,
+  "innovation_explanation_correct": 9,
+  "baseline_clarity_mean": 4.1,
+  "innovation_clarity_mean": 4.3,
+  "requested_tool_workflows_correct": 4,
+  "requested_tool_workflows": 7,
+  "baseline_stops": {
+    "clarify": 1,
+    "repeat_guard": 8,
+    "execution_failure": 1
+  },
+  "numerical_answer_gains": [],
+  "interpretation": "Final-answer-only correctness is unchanged. Y01 improves combined explanation adequacy but does not fix converter arguments; Y09 improves clarity; Y07 becomes more verbose. Retain assessed Variant A. No general accuracy superiority or independent generalization is claimed."
+}

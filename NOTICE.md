@@ -1,0 +1,1 @@
+Original base model: Liquid AI, LFM Open License v1.0. Dataset: OpenAI GSM8K, MIT. Adapter modified by mathematical supervised fine-tuning. Original checkpoint files are hash-preserved. Project reporting and semantic review used AI assistance. No independent human certification is implied. Elice assessment redistribution permission is not established.

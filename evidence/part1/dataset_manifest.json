@@ -1,0 +1,30 @@
+{
+  "model_id": "LiquidAI/LFM3-1.7B",
+  "model_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "tokenizer_chat_template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+  "dataset_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "seed": 42,
+  "max_length": 512,
+  "input_rows": 7471,
+  "retained": 7471,
+  "overlength_count": 0,
+  "artifacts": {
+    "train": {
+      "records": 5976,
+      "sha256": "eb25af592a2693b1c56db77fae1d1822d31f0a74be2bcdecc521cf52a20a96bd",
+      "max_tokens": 490,
+      "supervised_tokens": 540835
+    },
+    "validation": {
+      "records": 1495,
+      "sha256": "9accd73b78e68f39e912eea435c8b6ff8c00ddd4ea3a2b5a1196d879b3b75606",
+      "max_tokens": 440,
+      "supervised_tokens": 136459
+    }
+  },
+  "quality_limitations": [
+    "Whole-record exclusions preserve complete reasoning/tags but may bias lengths",
+    "Grouped split reduces known overlap without proving semantic independence",
+    "LFM3 compatibility and model gradients still require actual checks"
+  ]
+}

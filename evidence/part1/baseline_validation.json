@@ -1,0 +1,7 @@
+{
+  "nll": 1.6765606534717006,
+  "perplexity": 5.34713366333042,
+  "supervised_tokens": 136459,
+  "examples": 1495,
+  "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+}

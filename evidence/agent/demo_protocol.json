@@ -1,0 +1,45 @@
+{
+  "queries": [
+    "A laboratory fills 7 bottles with 425 grams each. Convert one bottle to kilograms, then calculate the total kilograms using the tools.",
+    "Use the calculator to check (97-25)/8.",
+    "Search the teaching notes and explain why an outlier can affect the mean more than the median.",
+    "A museum charges 9 dollars per admission. What was its total admission revenue? Explain any missing information.",
+    "Try the calculator on 21/0 and explain what its actual result means.",
+    "Try converting 12 centimetres into kilograms using the unit tool and explain the actual outcome."
+  ],
+  "agent": {
+    "model_id": "LiquidAI/LFM3-1.7B",
+    "model_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+    "selected_checkpoint": "models/fine_tuned/lfm3_part1_20261206_113342/epoch_2",
+    "checkpoint_files": {
+      "README.md": "7b4642aa708b9b633d7bedf0cd4ef0c3974502fa69818e3aadbe7f4e1c879408",
+      "adapter_config.json": "1454ac1ec7dc63fddf38c69924e0fea299f0d8abd3484f02230f21aee2906fcc",
+      "adapter_model.safetensors": "dbcbc71013214d1785ce7a3bfb4fbd8dffd1c2fa314e4d873980ddf952900a1e",
+      "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+      "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+      "tokenizer_config.json": "86f27a9379ad5932315ed8dd9c2b54ba83b942e4e9f6dcac19e5d75664d29637"
+    },
+    "tokenizer_template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "knowledge_sha256": "a4aa1eeb05ae6feeffc9fa0d6321641f0d25aa99609078baadfba23c6baffeed",
+    "implementation_hashes": {
+      "src/agent/knowledge_base.py": "a64026cdd639a3824d512a5a947b0cc913088fc0120f8603ebea762ea4dddec2",
+      "src/tools/educational.py": "afa2d7740a42b5a9d400b69d3bc879eadd83d02d6e865cae5a0fe6b79f8d4cd5",
+      "src/agent/react.py": "f9b7ec5a16ea86107b7dcdaf5cd4f28d92c7efb9d3ca3f66afd551bb586bb6a0"
+    },
+    "action_system_sha256": "42093c6fe812ce64f285c9d977bbe4e992d0db4424bac44c5bf50c7c7c67017f",
+    "final_system_sha256": "b6b2a05b847a3fad5fa4a75504ca3116a6fc700f746e66b93def2f2a36743c9b",
+    "decoding": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "enable_thinking": false,
+      "grammar": "xgrammar JSON schema",
+      "max_model_calls": 6
+    },
+    "dependencies": {
+      "xgrammar": "0.2.9",
+      "jsonschema": "4.26.0"
+    },
+    "adaptation": "Established Variant A; LFM3 native tokenizer template and newly selected LFM3 weights. Compatibility pending actual execution."
+  },
+  "note": "Reused development questions; successes require fresh semantic/workflow review."
+}

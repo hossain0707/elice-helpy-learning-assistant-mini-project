@@ -1,0 +1,47 @@
+{
+  "scope": "The fixed40validation questions already selected by seed42; not independent Part3 and not an official GSM8K test score",
+  "review": "AI-assisted, not independent human adjudication",
+  "timing": "Documented after baseline generation and before candidate generation; not represented as a preregistration before all model outputs",
+  "controls": {
+    "same_source_ids": true,
+    "same_generation_settings": true,
+    "training_or_validation_rows_modified": false
+  },
+  "reporting": {
+    "full_sample": 40,
+    "source_answer_agreement": "Compare final numerical answer with the frozen original source reference; preserve this metric independently of reference-quality concerns",
+    "mathematical_correctness": "Judge the question and explicit assumptions, not agreement with a demonstrably questionable source label",
+    "explanation_correctness": "Review calculations and logical support independently of final number and raw tag compliance",
+    "source_quality_sensitivity": "Also show the same37unflagged cases in both conditions, without replacing full40results"
+  },
+  "flagged_references": [
+    {
+      "source_id": 337,
+      "issue": "31 is the reported wine-or-soda union. Total gathering attendance additionally assumes nobody is outside those categories.",
+      "decision": "Flag conditional attendance inference; keep frozen source reference31 and full sample."
+    },
+    {
+      "source_id": 2195,
+      "issue": "Daily total10miles gives800over80days; source1600treats10asone-way.",
+      "decision": "Flag ambiguous total/one-way wording. Respect explicit assumptions in semantic review, retain source1600for strict agreement."
+    },
+    {
+      "source_id": 3414,
+      "issue": "Three baskets per week at4crabs and$3 gives36perweek. Source72treats3baskets as percollection twiceweekly, despite the per-week wording.",
+      "decision": "Flag inconsistent frequency. Do not equate agreement with72tounqualified mathematical correctness."
+    }
+  ],
+  "source_explanation_note": {
+    "source_id": 6407,
+    "issue": "Narrative says add7but question/equation use+6; correct final probability64%.",
+    "decision": "Keep this case; score mathematical explanations against the question. Do not require repeating a source typo."
+  },
+  "retained_conventions": [
+    "Rate/proportion word problems use their standard stated constant-rate interpretation; do not impose unmentioned stochastic assumptions solely to mark conventional valid answers wrong.",
+    "A relative-distance question using2timesfarther follows the conventional doubled-distance source interpretation unless the output explicitly justifies another reading."
+  ],
+  "limits": [
+    "No source-label exclusion changes the40case ROUGE or raw-format denominator.",
+    "The sensitivity subset does not establish independent generalization or significance."
+  ]
+}

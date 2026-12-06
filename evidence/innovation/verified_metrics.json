@@ -1,0 +1,35 @@
+{
+  "pairs": 10,
+  "baseline_mean_latency_s": 12.97428285793867,
+  "innovation_mean_latency_s": 18.477862733532675,
+  "baseline_p95_nearest_rank_s": 24.21482597105205,
+  "innovation_p95_nearest_rank_s": 29.259961796924472,
+  "baseline_calls": 35,
+  "innovation_calls": 44,
+  "revision_failures": 0,
+  "skipped_revisions": 1,
+  "performed_revisions": 9,
+  "baseline_operational_failures": 1,
+  "baseline_application_format_rate": 1,
+  "revision_application_format_rate": 1,
+  "note": "Additional revision compute disclosed. Format is application serialization, not learned raw compliance.",
+  "baseline_correct": 8,
+  "innovation_correct": 9,
+  "baseline_grounding_mean": 4.1,
+  "innovation_grounding_mean": 4.4,
+  "baseline_fabricated_inputs": 0,
+  "innovation_fabricated_inputs": 0,
+  "unchanged_workflow_successes": 6,
+  "gains": [
+    "Y01"
+  ],
+  "regressions": [],
+  "review_sha256": "139abea2e435dc4a03cf51c3ac029da78809752bd51929a40b622b5bd0732d60",
+  "limitations": [
+    "Reused ten development scenarios, not an independent generalization test",
+    "Same-model revision is not independent verification",
+    "A post-answer revision cannot repair unexecuted tool workflows",
+    "Single-reviewer judgment; reviewer identity/disclosure must be accurate"
+  ],
+  "adoption_signal": "candidate_for_review"
+}

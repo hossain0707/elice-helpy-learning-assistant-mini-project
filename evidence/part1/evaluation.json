@@ -1,0 +1,42 @@
+{
+  "full_validation": {
+    "nll": 0.5973016700588807,
+    "perplexity": 1.817208750122131,
+    "supervised_tokens": 136459,
+    "examples": 1495,
+    "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+  },
+  "generated_metrics": {
+    "baseline": {
+      "n": 40,
+      "rouge_l_mean": 0.35285605141358933,
+      "rouge_l_sample_std": 0.09952593960496287,
+      "raw_format_correct": 30,
+      "raw_format_rate": 0.75,
+      "median_latency_s": 5.08390517195221
+    },
+    "fine_tuned": {
+      "n": 40,
+      "rouge_l_mean": 0.4539134781966089,
+      "rouge_l_sample_std": 0.1386764157358184,
+      "raw_format_correct": 40,
+      "raw_format_rate": 1.0,
+      "median_latency_s": 3.2433327293256298
+    }
+  },
+  "generation_conditions": {
+    "thinking_requested": false,
+    "sampling": false,
+    "max_new_tokens": 384,
+    "raw_thinking_or_tag_violations_preserved": true
+  },
+  "rouge_scope": "entire Helpy target; lexical overlap,not mathematical correctness",
+  "manual_semantic_review": "pending for every paired output",
+  "limitations": [
+    "Small seeded validation sample is not independent Part3",
+    "Benchmark contamination cannot be ruled out",
+    "Disabling native thinking is documented as imperfect; raw violations count",
+    "GSM8K supports mathematics,not broad programming/science claims"
+  ],
+  "status": "numeric evaluation executed; semantic review and reflections pending"
+}

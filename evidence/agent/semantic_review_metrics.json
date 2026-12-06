@@ -1,0 +1,24 @@
+{
+  "cases": 6,
+  "reviewer": "AI-assisted semantic adjudication by Codex; not independent human review",
+  "review_sha256": "cd52bf8ea522344c065df55cc3f47a1732d99254ef0f5a0b0c317ea9fa4891c9",
+  "correct": 6,
+  "explanation_correct": 5,
+  "fully_correct": 5,
+  "workflow_ok": 4,
+  "requested_tool_workflows_correct": 3,
+  "requested_tool_workflows": 5,
+  "termination_counts": {
+    "repeat_guard": 6
+  },
+  "model_calls": 20,
+  "max_model_calls": 4,
+  "operational_failures": 0,
+  "mean_latency_s": 11.638173038023524,
+  "actual_tools_executed": [
+    "calculator",
+    "convert_units",
+    "search_knowledge_base"
+  ],
+  "limitation": "Core answer, fully correct explanation, workflow and stopping are separate; correct final quantities do not establish dependent-tool success."
+}

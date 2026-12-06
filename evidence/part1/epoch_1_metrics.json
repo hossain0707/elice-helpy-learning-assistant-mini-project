@@ -1,0 +1,10 @@
+{
+  "epoch": 1,
+  "update": 374,
+  "training_loss": 0.7461176940851494,
+  "nll": 0.6051484974186866,
+  "perplexity": 1.8315241653036702,
+  "supervised_tokens": 136459,
+  "examples": 1495,
+  "scope": "teacher-forced assistant tokens includingEOS; prompts/padding excluded"
+}

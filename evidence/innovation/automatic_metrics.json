@@ -1,0 +1,16 @@
+{
+  "pairs": 10,
+  "baseline_mean_latency_s": 12.97428285793867,
+  "innovation_mean_latency_s": 18.477862733532675,
+  "baseline_p95_nearest_rank_s": 24.21482597105205,
+  "innovation_p95_nearest_rank_s": 29.259961796924472,
+  "baseline_calls": 35,
+  "innovation_calls": 44,
+  "revision_failures": 0,
+  "skipped_revisions": 1,
+  "performed_revisions": 9,
+  "baseline_operational_failures": 1,
+  "baseline_application_format_rate": 1,
+  "revision_application_format_rate": 1,
+  "note": "Additional revision compute disclosed. Format is application serialization, not learned raw compliance."
+}

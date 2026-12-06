@@ -1,0 +1,9 @@
+{
+  "epoch": 2,
+  "update": 725,
+  "loss": 0.6896625707282665,
+  "learning_rate": 2.4811892837974806e-08,
+  "total_updates": 748,
+  "supervised_tokens_processed": 507033,
+  "wall_seconds": 1728.7381427511573
+}
