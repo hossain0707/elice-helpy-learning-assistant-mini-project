@@ -1,5 +1,7 @@
 # Reproducibility and artifact access
 
+Start with the [public submission notebook](../submission/Helpy_LFM3_MD_NAJMUL_HOSSAIN.ipynb) and [reader guide](../submission/README.md). Setup discovers the checkout from `submission/`. Saved results can be read without model execution.
+
 ## Evidence review without model execution
 Use Python 3.12 and `requirements-report.txt`. Set `HELPY_EXECUTION_MODE=REPORT` before starting Jupyter, then Run All. The notebook restores a hash-verified data-only capsule into `Helpy_LFM3_assets/evidence`. It displays recorded results; it does not generate new model answers. All visible outputs in the final release were regenerated through this CPU path in a fresh temporary workspace.
 

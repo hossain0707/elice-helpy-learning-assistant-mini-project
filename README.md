@@ -1,6 +1,9 @@
 # Helpy LFM3 — Educational Agent Research
 
+[![CPU verification](https://github.com/hossain0707/elice-helpy-learning-assistant-mini-project/actions/workflows/verify.yml/badge.svg)](https://github.com/hossain0707/elice-helpy-learning-assistant-mini-project/actions/workflows/verify.yml)
 Reproducible parameter-efficient adaptation, bounded tool execution and evidence-bound evaluation of a 1.7B language model.
+
+**[Open the public submission notebook](submission/Helpy_LFM3_MD_NAJMUL_HOSSAIN.ipynb)** · [Reader guide](submission/README.md) · [Model adapter](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA) · [Author](https://github.com/hossain0707)
 
 This project demonstrates an end-to-end AI engineering workflow: pinned educational data, assistant-token supervised fine-tuning, checkpoint integrity verification, a model-driven ReAct agent, adversarial evaluation, and an evidence-ledger revision experiment. The assessed architecture is preserved rather than replaced by unsuccessful enhancements.
 
@@ -37,11 +40,18 @@ The full workflow is bounded to six model calls. An optional evidence-ledger rev
 
 ## Review and reproduce
 
-- [Technical companion notebook](Helpy_LFM3_Technical_Companion.ipynb): visible recorded results and explicit execution controls.
+- [Public submission notebook](submission/Helpy_LFM3_MD_NAJMUL_HOSSAIN.ipynb): complete implementation, visible recorded results, five author analyses and explicit execution controls.
+- [Submission reader guide](submission/README.md): saved-results review, CPU reporting and model-execution requirements.
 - [Reproducibility](docs/REPRODUCIBILITY.md), [architecture](docs/ARCHITECTURE.md), [research findings](docs/RESEARCH_FINDINGS.md), [verification](docs/VERIFICATION.md).
 - `selected_adapter/`: the exact six selected files; `checkpoint_manifest.json` verifies their hashes.
 - `evidence/`: raw generated answers, traces, judgments and measured results, kept separately from fresh execution.
 - [Model destination](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA).
+
+Start with the notebook and reader guide. Use the model page for adapter artifacts and the evidence directory for detailed records. The current public tree excludes the private worksheet; the [8 December organization review](docs/PUBLIC_SUBMISSION_UPDATE_20261208.md) records preservation checks.
+
+## How this experiment relates to V2
+
+This first experiment measures the gap between improved formatting/loss and regressed mathematical correctness. [LFM3 V2](https://github.com/hossain0707/elice-helpy-lfm3-v2) investigates capability replay and KL regularization using a different mixture and evaluation design. They are separate experiments; their headline scores are not a controlled cross-project ranking.
 
 This repository publishes the technical companion, verified adapter and supporting engineering evidence. The issued assessment and private submission notebook are intentionally excluded. The exact adapter is also available on Hugging Face.
 

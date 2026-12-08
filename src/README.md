@@ -7,14 +7,14 @@
   teaching-note search, reused from the completed implementation.
 - `evaluation/`: Part 3 frozen suites, fresh inference runner and hash-bound
   semantic review/metrics/charts.
-- `innovation/`: unchanged; Part 4 is outside the current scope.
+- `innovation/`: the recorded evidence-ledger revision experiment and preserved implementation.
 
 Part 2/3 files mirror notebook cells and share the notebook's selected model,
 tokenizer, helpers and run context. They are not standalone executable programs.
 Run the readable corresponding sections in
-`Helpy_LFM3_MD_NAJMUL_HOSSAIN.ipynb` after Step 1.6. No imports from the previous
+`submission/Helpy_LFM3_MD_NAJMUL_HOSSAIN.ipynb` after Step 1.6. No imports from the previous
 project or private absolute runtime paths are required.
 
-Preparation is not verification of LFM3 inference. Dependencies, grammar
-compatibility, actual demonstrations and all new semantic judgments still need
-user execution and review. See `docs/parts23_adaptation.md` for details.
+Recorded outcomes and hash-bound reviews are retained in the notebook and
+evidence directory. New outputs require new semantic review. Loader compatibility
+limits remain documented in `docs/VERIFICATION.md`.
